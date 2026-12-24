@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<!-- BARRA SUPERIOR -->
+    <nav class="barra-nav">
+        <div class="nav-esquerda">
+            <a href="#" class="logo">LOGO</a>
+        </div>
+         <input type="text" class="barra-pesquisa" placeholder="Pesquisar...">
+        <button class="menu-btn" aria-label="Abrir menu">☰</button>
+    </nav>
+
+    <!-- CABEÇALHO DO PERFIL -->
+    <header class="profile-header">
+        <label for="input-banner" class="banner" id="banner-preview" title="Clique para mudar a capa">
+            <span class="editar-capa">Alterar capa</span>
+        </label>
+        <input type="file" id="input-banner" accept="image/*" hidden>
+
+        <!-- Barra com links divididos e foto no centro -->
+        <div class="profile-nav">
+            <div class="links-lado esquerda">
+                <a href="#">Reviews</a>
+                <a href="#">Albums</a>
+            </div>
+
+            <!-- Foto de perfil clicável -->
+            <div class="foto-container">
+                <label for="input-perfil" class="foto-label" title="Clique para mudar a foto de perfil">
+                    <img src="https://via.placeholder.com/140" alt="Foto de Perfil" class="foto-perfil" id="perfil-preview">
+                </label>
+                <input type="file" id="input-perfil" accept="image/*" hidden>
+            </div>
+
+            <div class="links-lado direito">
+                <a href="#">Artistas</a>
+                <a href="#">Playlists</a>
+            </div>
+        </div>
+    </header>
+
+</body>
+</html>
+
+    

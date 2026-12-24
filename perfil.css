@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* --- 1. BARRA SUPERIOR --- */
+.barra-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 12px 24px;
+    border-bottom: 2px solid #222;
+}
+
+.nav-esquerda {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #222;
+}
+
+.barra-pesquisa {
+    padding: 6px 12px;
+    border: 1px solid #888;
+    border-radius: 20px;
+    width: 220px;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* --- 2. CABEÇALHO DO PERFIL --- */
+.profile-header {
+    background-color: #ffffff;
+    border-bottom: 2px solid #222;
+}
+
+/* Banner (Header) personalizável */
+.banner {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 12px;
+    height: 150px;
+    background-color: #e0e0e0;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.editar-capa {
+    background-color: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.banner:hover .editar-capa {
+    opacity: 1;
+}
+
+/* Barra com links e foto no centro */
+.profile-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #222;
+    padding: 0 20px;
+    height: 60px;
+    position: relative;
+}
+
+.links-lado {
+    display: flex;
+    gap: 30px;
+    flex: 1;
+}
+
+.links-lado.esquerda {
+    justify-content: flex-end;
+    padding-right: 95px;
+}
+
+.links-lado.direito {
+    justify-content: flex-start;
+    padding-left: 95px;
+}
+
+.links-lado a {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.links-lado a:hover {
+    text-decoration: underline;
+}
+
+/* Foto redonda centrada e sobreposta */
+.foto-container {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 5px;
+}
+
+.foto-label {
+    cursor: pointer;
+    display: block;
+}
+
+.foto-perfil {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 3px solid #222;
+    background-color: #fff;
+    object-fit: cover;
+    display: block;
+    transition: filter 0.2s;
+}
+
+.foto-perfil:hover {
+    filter: brightness(0.85);
+}
